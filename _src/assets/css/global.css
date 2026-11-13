@@ -18,38 +18,40 @@ textarea {
 }
 
 /* Fonts */
-/* source-sans-3-regular - latin */
+/* source-serif-4-regular - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: "Source Sans 3";
+  font-family: "Source Serif";
   font-style: normal;
   font-weight: 400;
-  src: url("/assets/fonts/source-sans-3-v15-latin-regular.woff2")
+  src: url("/assets/fonts/source-serif-4-v15-latin-regular.woff2")
     format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
-/* source-sans-3-italic - latin */
+/* source-serif-4-italic - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: "Source Sans 3";
+  font-family: "Source Serif";
   font-style: italic;
   font-weight: 400;
-  src: url("/assets/fonts/source-sans-3-v15-latin-italic.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  src: url("/assets/fonts/source-serif-4-v15-latin-italic.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
-/* source-sans-3-600 - latin */
+/* source-serif-4-700 - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: "Source Sans 3";
+  font-family: "Source Serif";
   font-style: normal;
-  font-weight: 600;
-  src: url("/assets/fonts/source-sans-3-v19-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-weight: 700;
+  src: url("/assets/fonts/source-serif-4-v15-latin-700.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
-/* source-serif-4-600 - latin */
+/* source-code-pro-regular - latin */
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
-  font-family: "Source Serif 4";
+  font-family: "Source Code Pro";
   font-style: normal;
-  font-weight: 600;
-  src: url("/assets/fonts/source-serif-4-v14-latin-600.woff2") format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+  font-weight: 400;
+  src: url("/assets/fonts/source-code-pro-v32-latin-regular.woff2")
+    format("woff2"); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
 }
 
 /* Variables */
@@ -67,12 +69,14 @@ textarea {
 
   /* Fonts */
   --font-headings:
-    "Source Serif 4", "Iowan Old Style", "Palatino Linotype", "URW Palladio L",
+    "Source Serif", "Iowan Old Style", "Palatino Linotype", "URW Palladio L",
     P052, serif;
-  --font-body: "Source Sans 3", system-ui, sans-serif;
+  --font-body:
+    "Source Serif", "Iowan Old Style", "Palatino Linotype", "URW Palladio L",
+    P052, serif;
   --font-code:
-    ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, Consolas,
-    "DejaVu Sans Mono", monospace;
+    "Source Code Pro", ui-monospace, "Cascadia Code", "Source Code Pro", Menlo,
+    Consolas, "DejaVu Sans Mono", monospace;
 
   /* Space */
   --space-xxxxsmall: 0.25rem;
@@ -169,7 +173,7 @@ h4,
 h5,
 h6 {
   font-family: var(--font-headings);
-  font-weight: 600;
+  font-weight: 700;
   line-height: 1.2;
 }
 
@@ -222,7 +226,7 @@ blockquote {
 blockquote cite {
   display: block;
   font-style: normal;
-  font-weight: 600;
+  font-weight: 700;
   margin-top: var(--space);
 }
 
@@ -277,7 +281,7 @@ td {
 }
 
 th {
-  font-weight: 600;
+  font-weight: 700;
 }
 
 th,
@@ -467,7 +471,7 @@ input[type="submit"]:focus {
 .site-title,
 .site-navigation a {
   display: inline-block;
-  font-weight: 600;
+  font-weight: 700;
   padding: var(--space-xxsmall);
 }
 
