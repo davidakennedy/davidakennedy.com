@@ -49,6 +49,6 @@ If that's not enough, here are some of the latest posts from my blog.
 
 I'm currently:
 
-- Designing experiences related managing dependents on VA.gov, helping Veterans obtain their benefits.
-- Taking guitar lessons, learning small parts of songs like _I Won't Back Down_ and _Water's Edge_.
+- Designing experiences in civic technology at the Alcohol, Tobacco, Firearms and Explosives (ATF).
+- Taking guitar lessons, learning small parts of songs like _Zombie_ and _Talk Tonight_.
 - Slinging kettlebells around even more. I'm starting to use the 20 kg bells more for some workouts.
