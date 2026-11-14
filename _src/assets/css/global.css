@@ -295,7 +295,7 @@ hr {
   border: none;
   height: 0.1em;
   margin: auto;
-  width: 16px;
+  width: 1.25em;
 }
 
 ul:not([class]),
