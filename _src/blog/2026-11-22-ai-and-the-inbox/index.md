@@ -1,6 +1,6 @@
 ---
 title: AI and the Inbox
-description:
+description: Welcome to tge future?
 date: 2026-11-22T23:38:34+00:00
 permalink: /blog/ai-and-the-inbox/
 tags:
