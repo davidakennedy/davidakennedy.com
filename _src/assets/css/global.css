@@ -113,6 +113,9 @@ body {
   body {
     font-size: 125%;
   }
+  header {
+    font-size: 80%;
+  }
 }
 
 /* Utilities */
@@ -234,7 +237,7 @@ pre {
   border: 0.05em solid var(--color-decorative);
   border-radius: 0.1em;
   font-family: var(--font-code);
-  font-size: 87.5%;
+  font-size: 90%;
   line-height: 1.2;
   margin: var(--space-xxsmall) 0;
   overflow: auto;
@@ -254,7 +257,7 @@ abbr {
 }
 
 small {
-  font-size: 87.5%;
+  font-size: 80%;
 }
 
 table,
@@ -314,7 +317,7 @@ li > ol:not([class]) {
 }
 
 figcaption {
-  font-size: 87.5%;
+  font-size: 80%;
   margin-top: var(--space-xxxxsmall);
 }
 
@@ -360,12 +363,6 @@ a:focus {
   outline: 0.1em solid var(--color-text);
   outline-offset: 0.1em;
   text-decoration: none;
-}
-
-.skip-link {
-  display: inline-block;
-  font-size: 75%;
-  padding: var(--space-xxsmall);
 }
 
 .image-link {
@@ -452,12 +449,6 @@ input[type="submit"]:focus {
 }
 
 /* Containers and spacing */
-.skip {
-  margin-bottom: var(--space);
-  margin-top: var(--space);
-  text-align: center;
-}
-
 .site-header {
   align-items: center;
   display: flex;
@@ -468,11 +459,10 @@ input[type="submit"]:focus {
   padding: var(--space-xxlarge) 0 var(--space-xlarge);
 }
 
-.site-title,
-.site-navigation a {
+.site-breadcrumbs .nav-item:not(:last-child)::after {
+  content: "/";
   display: inline-block;
-  font-weight: 700;
-  padding: var(--space-xxsmall);
+  vertical-align: middle;
 }
 
 .site-content {
@@ -489,7 +479,7 @@ input[type="submit"]:focus {
   align-items: center;
   display: flex;
   flex-wrap: wrap;
-  font-size: 75%;
+  font-size: 80%;
   justify-content: space-between;
   margin: 0 auto;
   max-width: 45rem;

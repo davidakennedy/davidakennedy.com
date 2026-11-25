@@ -2,12 +2,6 @@
 <html lang="en">
   {% include "partials/head.njk" %}
   <body>
-    <div class="skip">
-      <a class="skip-link" href="#content">Skip to content</a>
-    </div>
-
-    <hr>
-
     <header id="masthead" class="site-header">
       {% block header %} {% endblock header %}
     </header>
@@ -15,8 +9,6 @@
     <main id="content" class="site-content" tabindex="-1">
       {% block content %} {% endblock content %}
     </main>
-
-    <hr>
 
     <footer id="colophon" class="site-footer">
       {% block footer %} {% endblock footer %}

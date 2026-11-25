@@ -1,14 +1,14 @@
 {% set navBreadcrumbs = collections.all | eleventyNavigationBreadcrumb(eleventyNavigation.key) %}
-{% if navBreadcrumbs.length > 0 %}
+{% if page.url === "/" | url or navBreadcrumbs.length > 0 %}
   <nav class="site-breadcrumbs" aria-label="Breadcrumbs">
-    <div class="nav">
-      {% for crumb in navBreadcrumbs %}
-        {% if page.url === crumb.url %}
-          <a aria-current="page" href="{{ crumb.url | url }}">{{ crumb.title }}</a>
-        {%- else -%}
-          <a href="{{ crumb.url | url }}">{{ crumb.title }}</a>
-        {%- endif -%}
-      {% endfor %}
-    </div>
+    <ul class="nav">
+      {% if page.url === "/" | url %}
+        <li class="nav-item" aria-current="page">{% include "partials/site-title.njk" %}</li>
+      {% else %}
+        {% for crumb in navBreadcrumbs %}
+          <li class="nav-item"><a href="{{ crumb.url | url }}" class="nav-link">{{ crumb.title }}</a></li>
+        {% endfor %}
+      {% endif %}
+    </ul>
   </nav>
 {% endif %}

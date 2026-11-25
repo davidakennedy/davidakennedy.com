@@ -3,7 +3,6 @@ title: Just Call Me DK. I'm a design leader focused on user experience, inclusiv
 description: The website for David A. Kennedy, a designer and accessibility advocate.
 eleventyNavigation:
   key: Home
-  title: David A. Kennedy
 layout: home
 ---
 
