@@ -3,7 +3,7 @@ title: Blog
 description: Where David A. Kennedy goes to write.
 eleventyNavigation:
   key: Blog
-  order: 2
+  parent: Home
 pagination:
   data: collections.posts
   size: 10

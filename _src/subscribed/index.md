@@ -1,6 +1,9 @@
 ---
 title: Thank You for Subscribing
 description: You're the best for signing up.
+eleventyNavigation:
+  key: Thank You for Subscribing
+  parent: Home
 layout: page
 ---
 
