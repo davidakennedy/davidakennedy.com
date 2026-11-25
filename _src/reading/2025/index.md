@@ -32,5 +32,3 @@ A page detailing what I read in 2025. Any must-read recommendations will have a 
 20. _On Tyranny: Twenty Lessons from the Twentieth Century_ by Timothy Snyder
 21. _A Court of Wings and Ruin_ by Sarah J. Maas
 22. _Win Every Argument: The Art of Debating, Persuading, and Public Speaking_ by Mehdi Hasan
-
-[Back to Reading](/reading/)
