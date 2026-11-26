@@ -11,7 +11,3 @@
 .title + .meta {
   margin-top: var(--space-xxxsmall);
 }
-
-.blog-link svg {
-  vertical-align: middle;
-}

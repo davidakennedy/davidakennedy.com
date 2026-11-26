@@ -32,7 +32,6 @@ https://davidakennedy.com
   - 11ty (https://www.11ty.io/)
 
 - Libraries
-  - Feather Icons (https://feathericons.com/)
   - Reasonable Colors (https://reasonable.work/colors/)
   - Source Sans (https://github.com/adobe-fonts/source-sans)
   - Source Code Pro (https://github.com/adobe-fonts/source-code-pro)

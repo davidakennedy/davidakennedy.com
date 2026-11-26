@@ -18,11 +18,6 @@
   left: var(--space-2small);
 }
 
-.email-signup svg,
-.pagination svg {
-  vertical-align: middle;
-}
-
 /* Post list */
 .post-list {
   list-style: none;
