@@ -1,6 +1,7 @@
 export default {
   title: "David A. Kennedy",
   url: "https://davidakennedy.com/",
+  tagline: "The website of David A. Kennedy",
   description:
     "David A. Kennedy's personal website and blog about inclusive design, open source and life.",
   locale: "en_US",

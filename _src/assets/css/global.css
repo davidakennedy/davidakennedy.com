@@ -467,6 +467,11 @@ input[type="submit"]:focus {
   padding: var(--space-17large) 0 0;
 }
 
+.site-title {
+  font-style: italic;
+  padding: 0 var(--space-2small) 0;
+}
+
 .site-breadcrumbs .nav-item:not(:last-child)::after {
   content: "/";
   display: inline-block;
