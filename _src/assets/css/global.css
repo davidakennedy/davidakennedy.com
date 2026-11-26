@@ -79,22 +79,28 @@ textarea {
     Consolas, "DejaVu Sans Mono", monospace;
 
   /* Space */
-  --space-xxxxsmall: 0.25rem;
-  --space-xxxsmall: 0.5rem;
-  --space-xxsmall: 0.75rem;
-  --space-xsmall: 1rem;
+  --space-4small: 0.25rem;
+  --space-3small: 0.5rem;
+  --space-2small: 0.75rem;
+  --space-1small: 1rem;
   --space-small: 1.25rem;
   --space: 1.5rem;
   --space-large: 1.75rem;
-  --space-xlarge: 2rem;
-  --space-xxlarge: 2.25rem;
-  --space-xxxlarge: 2.5rem;
-  --space-xxxxlarge: 2.75rem;
-  --space-xxxxxlarge: 3rem;
-  --space-xxxxxxlarge: 3.25rem;
-  --space-xxxxxxxlarge: 3.5rem;
-  --space-xxxxxxxxlarge: 3.75rem;
-  --space-xxxxxxxxxlarge: 4rem;
+  --space-1large: 2rem;
+  --space-2large: 2.25rem;
+  --space-3large: 2.5rem;
+  --space-4large: 2.75rem;
+  --space-5large: 3rem;
+  --space-6large: 3.25rem;
+  --space-7large: 3.5rem;
+  --space-8large: 3.75rem;
+  --space-9large: 4rem;
+  --space-10large: 4.25rem;
+  --space-11large: 4.5rem;
+  --space-12large: 4.75rem;
+  --space-13large: 5rem;
+  --space-14large: 5.25rem;
+  --space-15large: 5.5rem;
 
   /* Some styles */
   background-color: var(--color-background);
@@ -159,7 +165,7 @@ body {
 }
 
 .nav a {
-  padding: var(--space-xxsmall);
+  padding: var(--space-2small);
 }
 
 /* Intro utility */
@@ -212,7 +218,7 @@ h6 {
 .stack > * + h4,
 .stack > * + h5,
 .stack > * + h6 {
-  margin-top: var(--space-xxxxxlarge);
+  margin-top: var(--space-5large);
 }
 
 figcaption {
@@ -223,7 +229,7 @@ figcaption {
 blockquote {
   border-left: 0.1em solid var(--color-uie);
   font-style: italic;
-  padding: 0 var(--space-xxsmall);
+  padding: 0 var(--space-2small);
 }
 
 blockquote cite {
@@ -239,9 +245,9 @@ pre {
   font-family: var(--font-code);
   font-size: 90%;
   line-height: 1.2;
-  margin: var(--space-xxsmall) 0;
+  margin: var(--space-2small) 0;
   overflow: auto;
-  padding: var(--space-xxsmall);
+  padding: var(--space-2small);
   white-space: pre-wrap;
 }
 
@@ -308,7 +314,7 @@ ol:not([class]) {
 
 ul > li + li:not([class]),
 ol > li + li:not([class]) {
-  margin-top: var(--space-xxxsmall);
+  margin-top: var(--space-3small);
 }
 
 li > ul:not([class]),
@@ -318,7 +324,7 @@ li > ol:not([class]) {
 
 figcaption {
   font-size: 80%;
-  margin-top: var(--space-xxxxsmall);
+  margin-top: var(--space-4small);
 }
 
 img {
@@ -456,7 +462,7 @@ input[type="submit"]:focus {
   justify-content: space-between;
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-xxlarge) 0 var(--space-xlarge);
+  padding: var(--space-2large) 0 var(--space-1large);
 }
 
 .site-breadcrumbs .nav-item:not(:last-child)::after {
@@ -468,7 +474,7 @@ input[type="submit"]:focus {
 .site-content {
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-xlarge) var(--space-xxsmall) var(--space-xxxxxxxxxlarge);
+  padding: var(--space-1large) var(--space-2small) var(--space-9large);
 }
 
 .content > * {
@@ -483,16 +489,16 @@ input[type="submit"]:focus {
   justify-content: space-between;
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-xlarge) 0 var(--space-xxlarge);
+  padding: var(--space-1large) 0 var(--space-2large);
 }
 
 .site-footer > *:not(nav) {
-  padding: 0 var(--space-xxsmall);
+  padding: 0 var(--space-2small);
 }
 
 /* A few one-offs */
 .home-page .stack > .title + div {
-  margin-top: var(--space-xxxxxlarge);
+  margin-top: var(--space-5large);
 }
 
 /* Going dark */

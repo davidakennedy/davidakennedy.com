@@ -7,15 +7,15 @@
 
 .pagination a {
   display: inline-block;
-  padding: var(--space-xxsmall);
+  padding: var(--space-2small);
 }
 
 .older-posts a {
-  right: var(--space-xxsmall);
+  right: var(--space-2small);
 }
 
 .newer-posts a {
-  left: var(--space-xxsmall);
+  left: var(--space-2small);
 }
 
 .email-signup svg,
@@ -31,7 +31,7 @@
 .year-number {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-xxxxxsmall);
+  gap: var(--space-5small);
 }
 
 .year-number .meta {
@@ -39,13 +39,13 @@
 }
 
 .post-list > * + * {
-  margin-top: var(--space-xxxxxlarge);
+  margin-top: var(--space-5large);
 }
 
 .post-list + .year-number {
-  margin-top: var(--space-xxxxxxxxxlarge);
+  margin-top: var(--space-9large);
 }
 
 .post-list .post-excerpt {
-  margin-top: var(--space-xxxsmall);
+  margin-top: var(--space-3small);
 }
