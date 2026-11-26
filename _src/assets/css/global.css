@@ -101,6 +101,8 @@ textarea {
   --space-13large: 5rem;
   --space-14large: 5.25rem;
   --space-15large: 5.5rem;
+  --space-16large: 5.75rem;
+  --space-17large: 6rem;
 
   /* Some styles */
   background-color: var(--color-background);
@@ -462,7 +464,7 @@ input[type="submit"]:focus {
   justify-content: space-between;
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-2large) 0 var(--space-1large);
+  padding: var(--space-17large) 0 0;
 }
 
 .site-breadcrumbs .nav-item:not(:last-child)::after {
@@ -474,7 +476,7 @@ input[type="submit"]:focus {
 .site-content {
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-1large) var(--space-2small) var(--space-9large);
+  padding: var(--space) var(--space-2small) 0;
 }
 
 .content > * {
@@ -489,10 +491,10 @@ input[type="submit"]:focus {
   justify-content: space-between;
   margin: 0 auto;
   max-width: 45rem;
-  padding: var(--space-1large) 0 var(--space-2large);
+  padding: var(--space-17large) 0 var(--space-1large);
 }
 
-.site-footer > *:not(nav) {
+.site-footer > * {
   padding: 0 var(--space-2small);
 }
 

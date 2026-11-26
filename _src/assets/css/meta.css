@@ -1,6 +1,6 @@
 .meta {
   color: var(--color-light-text);
-  font-size: 87.5%;
+  font-size: 80%;
   font-style: italic;
 }
 
@@ -9,5 +9,5 @@
 }
 
 .title + .meta {
-  margin-top: var(--space-xxxsmall);
+  margin-top: var(--space-3small);
 }
