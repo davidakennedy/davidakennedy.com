@@ -197,11 +197,11 @@ h6 {
 }
 
 h1 {
-  font-size: 150%;
+  font-size: 180%;
 }
 
 h2 {
-  font-size: 130%;
+  font-size: 150%;
 }
 
 h3 {
@@ -210,7 +210,7 @@ h3 {
 
 h4 {
   font-size: 110%;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.075em;
   text-transform: uppercase;
 }
 
