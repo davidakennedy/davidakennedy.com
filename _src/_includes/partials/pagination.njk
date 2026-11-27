@@ -2,8 +2,8 @@
 <nav class="pagination" aria-label="Archive">
   {% if pagination.nextPageLink %}
     <span class="older-posts">
-      <span class="glyph">&larr;</span>
       <a class="pagination-link" href="{{ pagination.nextPageHref | url }}">
+        <span class="glyph">&larr;</span>
         Older posts
       </a>
     </span>
@@ -14,8 +14,8 @@
     <span class="newer-posts">
       <a class="pagination-link" href="{{ pagination.previousPageHref | url }}">
         Newer posts
+        <span class="glyph">&rarr;</span>
       </a>
-      <span class="glyph">&rarr;</span>
     </span>
   {% else %}
   {% endif %}
