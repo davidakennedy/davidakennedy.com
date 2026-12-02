@@ -25,3 +25,5 @@ The list:
 7. _Effortless Outfits: The Men's Guide to Matching Clothes for Powerful Impression in Personal and Professional Life_ by Robert van Tongeren
 8. _The Dog of the South_ by Charles Portis
 9. _Inside the Box_ by David Epstein
+10. _The Front Runner_ by Brendan O'Meara
+11. _How to Talk So Teens Will Listen & Listen So Teens Will Talk_ by Adele Faber, Elaine Mazlish
