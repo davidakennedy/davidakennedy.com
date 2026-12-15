@@ -4,6 +4,7 @@ description: AI publishes and your writing perishes.
 date: 2026-12-12T18:19:44+00:00
 permalink: /blog/on-writing-and-ai/
 tags:
+  - AI
   - Personal
   - Writing
 ---
